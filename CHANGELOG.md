@@ -52,7 +52,7 @@ We have structured the dashboard to answer the most important questions about th
 
 ### 🔗 Ready to explore the data?
 
-[![Get Dashboard](https://img.shields.io/badge/📊_GET_DASHBOARD-FF9933?style=for-the-badge&logoColor=white)](https://share.google/feEeOtGQImoVv76Ol)
+[![Get Dashboard](https://img.shields.io/badge/📊_GET_DASHBOARD-FF9933?style=for-the-badge&logoColor=white)](https://share.google/Go36vf2e11YneRpK5)
 
 </div>
 
@@ -85,7 +85,7 @@ Once both servers are running, open your browser and navigate to `http://localho
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-138808?style=for-the-badge&logoColor=white)](https://share.google/feEeOtGQImoVv76Ol)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-138808?style=for-the-badge&logoColor=white)](https://share.google/Go36vf2e11YneRpK5)
 
 </div>
 
@@ -149,7 +149,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start exploring the data today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-3776AB?style=for-the-badge&logoColor=white)](https://share.google/feEeOtGQImoVv76Ol)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-3776AB?style=for-the-badge&logoColor=white)](https://share.google/Go36vf2e11YneRpK5)
 
 <sub>Crafted with precision and ❤️ by the Aadhaar Statistics Dashboard community</sub>
 
